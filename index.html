@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <!-- Font Awesome -->
+        <link
+            rel="stylesheet"
+            href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css"
+        />
+        <!-- Google Fonts -->
+        <link
+            href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&display=swap"
+            rel="stylesheet"
+        />
+        <!-- Stylesheet -->
+        <link rel="stylesheet" href="style.css" />
+        <title>Dictionary Web Application</title>
+    </head>
+    <body>
+        <!-- Dark Mode Toggle - Pill Style -->
+        <button class="theme-toggle" id="theme-toggle" aria-label="Toggle dark mode">
+            <div class="toggle-track">
+                <div class="toggle-icons">
+                    <span class="toggle-icon-light">
+                        <i class="fas fa-sun"></i>
+                    </span>
+                    <span class="toggle-icon-dark">
+                        <i class="fas fa-moon"></i>
+                        <i class="fas fa-star"></i>
+                    </span>
+                </div>
+                <div class="toggle-knob" id="toggle-knob"></div>
+            </div>
+        </button>
+
+        <!-- Main Heading -->
+        <div class="header-section">
+            <h1>Dictionary Web Application</h1>
+            <p class="header-subtitle">Discover meanings, definitions, and visual context</p>
+        </div>
+
+        <!-- Audio Element for Pronunciation -->
+        <audio id="sound"></audio>
+
+        <!-- Main Container -->
+        <div class="container">
+            <!-- Search Section -->
+            <div class="search-box">
+                <div class="input-wrapper">
+                    <i class="fas fa-search search-icon"></i>
+                    <input
+                        type="text"
+                        placeholder="Search a word (e.g., toothbrush)"
+                        id="inp-word"
+                        aria-label="Word input"
+                    />
+                </div>
+                <button id="search-btn" aria-label="Search word">
+                    <span class="btn-text">Search</span>
+                    <span class="btn-loader" style="display: none;">
+                        <i class="fas fa-spinner fa-spin"></i>
+                    </span>
+                </button>
+            </div>
+
+            <!-- Search History -->
+            <div class="search-history" id="search-history"></div>
+
+            <!-- Results Section -->
+            <div class="result" id="result" role="region" aria-live="polite"></div>
+        </div>
+
+        <!-- Script -->
+        <script src="script.js"></script>
+    </body>
+</html>
